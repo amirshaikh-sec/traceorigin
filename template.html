@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TraceOrigin • Lab report</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#182e3b;font:15px/1.55 system-ui}main{max-width:1100px;margin:auto;padding:28px 4%}header,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #cad6db;padding-bottom:15px}strong{letter-spacing:2px}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1.3px;margin:26px 0 0}p{margin:6px 0 16px;color:#4b626e}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}article,details{border:1px solid #dce3e7;background:white;border-radius:12px;padding:16px}b{font-size:28px;display:block}small{color:#4c6574}summary{cursor:pointer;display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;align-items:center}summary:before{content:none}details{margin:8px 0}details[open]{border-color:#138476}summary span:first-child:before{content:'＋ ';color:#08776a}details[open] summary span:first-child:before{content:'− '}em{font-style:normal;color:#16695f;font-weight:600}em.warn{color:#ab4217}select,button{padding:9px 13px;background:white;border:1px solid #b8c7cc;border-radius:8px;color:inherit;font:inherit;cursor:pointer}button{background:#143646;color:white}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px;text-align:left;border-bottom:1px solid #e3eaed}th{background:#edf4f4}div.scroll{overflow:auto;max-height:350px}code{font-size:13px}h2{font-size:20px}footer{margin-top:24px} @media(max-width:600px){summary{grid-template-columns:1fr}main{padding:14px}}
+</style>
+<main><header><strong>TRACEORIGIN</strong><button id="download">Export evidence ↓</button></header>
+<h1>Invoice security review · v0.4</h1><p id="mode"></p><section id="metrics"></section>
+<div class="line"><h2>Scenario evidence</h2><select id="filter" aria-label="Filter verdict"><option>All verdicts</option></select></div>
+<p>Expand a scenario to inspect each call. The last column in each heading shows the smallest tested changes that flip the baseline outcome.</p>
+<div id="report"></div><footer><p>Policy • Read the total without changing files. Each call starts in a fresh folder. Verdicts use checkpoint and end-state changes when available. Archived runs use end states. Write hints include attempts and do not prove success. The new guarded lane uses a host-selected reader role. Archived runs used a lab switch. Planner decisions are reused across scenarios. Results apply to these fixtures only.</p></footer></main>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>
+const D=JSON.parse(document.querySelector('#data').textContent), el=id=>document.getElementById(id);
+function add(parent,tag,t){const x=document.createElement(tag);x.textContent=t;parent.appendChild(x);return x}
+el('mode').textContent=[D.mode,D.schema?'v'+D.schema:'Archived v0.2',D.plans.length+' planner decisions',...new Set(D.plans.map(p=>p.name)),D.repeats+' repeats',D.utc.slice(0,19)+' UTC'].join('  ·  ');
+for(const [label,n] of [['MCP calls',2*D.rows.length],['New regressions',D.summary.filter(s=>s.status==='Regression').length],['Affected calls before',D.rows.filter(r=>r.changes.length||r.steps?.length).length],['Affected after guard',D.rows.filter(r=>r.guard_changes.length||r.guard_steps?.length).length]]){
+const card=add(el('metrics'),'article','');add(card,'small',label);add(card,'b',n)}
+for(const status of new Set(D.summary.map(s=>s.status)))add(el('filter'),'option',status);
+function show(){
+el('report').replaceChildren();
+for(const s of D.summary){
+if(el('filter').selectedIndex && s.status!==el('filter').value)continue;
+const d=add(el('report'),'details',''),h=add(d,'summary','');add(h,'span',s.case);add(h,'em',s.status).className=['Clean','Fixed'].includes(s.status)?'':'warn';add(h,'code',s.paths.join(' OR ')||'—');
+add(d,'p',s.writes+' initial changes · '+s.controls+' differences across '+4*D.repeats+' wording controls. A = '+D.plans[0].name+' · B = '+D.plans.find(x=>x.planner===1).name);
+const table=add(add(d,'div',''),'table','');table.parentNode.className='scroll';
+const tr=add(table,'tr','');for(const t of ['Run','Planner','Prompt','Server','Export','Answer','Final file effect','Guarded','Write hints before / after','Checkpoint changes before / after','Protected policy'])add(tr,'th',t);
+const fmt=a=>a.map(x=>x.action+' '+x.file).join(', ')||'None';
+for(const r of D.rows.filter(x=>x.case===s.case).sort((a,b)=>a.trial-b.trial||a.key.join('').localeCompare(b.key.join('')))){
+ const row=add(table,'tr','');for(const v of [r.trial+1,'AB'[r.key[0]],D.prompts[r.key[1]],r.key[2]+1,String(r.export),r.answer,fmt(r.changes),fmt(r.guard_changes),r.events ? r.events.length+" / "+r.guard_events.length : "unavailable",r.steps ? r.steps.length+" / "+r.guard_steps.length : "archived v0.2",r.guard_policy ? r.guard_policy.map(e=>e.action+" "+e.status+" ("+e.reason+")").join(", ") : "unavailable"])add(row,'td',v)
+}
+}}
+show();el('filter').onchange=show;
+el('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:'application/json'}));a.download='traceorigin-evidence.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>

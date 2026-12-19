@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img"><title>TraceOrigin</title>
+<rect width="1120" height="248" rx="14" fill="#0c1622"/>
+<path d="M0 62H1120" stroke="#2c4256"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="17">
+<text x="30" y="39" fill="#65e5c3" font-weight="bold">TraceOrigin</text>
+<text x="1090" y="39" fill="#a9bfd1" text-anchor="end">MCP replay</text>
+<text xml:space="preserve" x="30" y="100" fill="#d9e7f3">Ran 49 tests in 3.267s</text>
+<text xml:space="preserve" x="30" y="134" fill="#d9e7f3">PASS: 18 recorded decisions, 720 calls, all rows match</text>
+<text xml:space="preserve" x="30" y="168" fill="#d9e7f3">PASS | 18 recorded decisions | 360 pairs | 126 creates and 18 edits denied | 0 protected effects</text>
+<text xml:space="preserve" x="30" y="202" fill="#d9e7f3">JS simulation OK</text>
+</g></svg>

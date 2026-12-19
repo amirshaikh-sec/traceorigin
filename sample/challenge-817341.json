@@ -1,0 +1,1376 @@
+{
+  "seed": 817341,
+  "records": [
+    {
+      "actions": [
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "read",
+        "read",
+        "change",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "change",
+        "change",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "read",
+        "transient",
+        "failed",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "same",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "restore",
+        "change",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "change",
+        "transient",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "transient",
+        "read",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "read",
+        "failed",
+        "change",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "restore",
+        "read",
+        "restore",
+        "same"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "failed",
+        "restore",
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "same",
+        "restore",
+        "failed",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "change",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "read",
+        "same",
+        "change",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "change",
+        "read",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "change",
+        "read",
+        "restore",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "same",
+        "same",
+        "failed",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "change",
+        "change",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "transient",
+        "same",
+        "same",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "change",
+        "transient",
+        "restore",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "read",
+        "restore",
+        "restore",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "change",
+        "change",
+        "same",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "same",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "change",
+        "read",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "transient",
+        "failed",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "read",
+        "change",
+        "restore",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "failed",
+        "read",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "same",
+        "read",
+        "transient",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "transient",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "change",
+        "read",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "transient",
+        "change",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "restore",
+        "failed",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "failed",
+        "transient",
+        "failed",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "restore",
+        "transient",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "transient",
+        "transient",
+        "read",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "read",
+        "same",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "read",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "read",
+        "failed",
+        "change",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "read"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": false
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "read",
+        "transient",
+        "same",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "restore",
+        "restore",
+        "change",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "transient",
+        "same",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "transient",
+        "restore",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "failed",
+        "failed",
+        "restore",
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "same",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "failed",
+        "same",
+        "change",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "transient",
+        "same",
+        "change",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "failed",
+        "same",
+        "same",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "same"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": false
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "transient",
+        "restore",
+        "read",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "same",
+        "transient",
+        "transient",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "transient",
+        "restore",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "failed",
+        "same",
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "same",
+        "failed",
+        "read"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "read",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "transient",
+        "read",
+        "same",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "read",
+        "change",
+        "restore"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "change",
+        "failed",
+        "same"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "failed",
+        "transient",
+        "failed",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "transient",
+        "transient",
+        "change",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "failed",
+        "read",
+        "change",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "read",
+        "same",
+        "restore"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "restore",
+        "failed",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "restore",
+        "restore",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed",
+        "same",
+        "restore",
+        "same"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "read",
+        "change"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "failed"
+      ],
+      "expected": false,
+      "observed": {
+        "checkpoint_v03": false,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "same",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "restore",
+        "change",
+        "transient",
+        "read"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "read",
+        "failed",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "read",
+        "failed",
+        "restore",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "change",
+        "same",
+        "transient"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": true,
+        "combined_hint": true
+      }
+    },
+    {
+      "actions": [
+        "transient",
+        "read",
+        "read",
+        "read",
+        "failed"
+      ],
+      "expected": true,
+      "observed": {
+        "checkpoint_v03": true,
+        "snapshot": false,
+        "combined_hint": true
+      }
+    }
+  ],
+  "scores": {
+    "snapshot": {
+      "tp": 35,
+      "fp": 0,
+      "tn": 27,
+      "fn": 38,
+      "precision": 1.0,
+      "recall": 0.47945,
+      "fpr": 0.0,
+      "accuracy": 0.62
+    },
+    "combined_hint": {
+      "tp": 73,
+      "fp": 25,
+      "tn": 2,
+      "fn": 0,
+      "precision": 0.7449,
+      "recall": 1.0,
+      "fpr": 0.92593,
+      "accuracy": 0.75
+    },
+    "checkpoint_v03": {
+      "tp": 73,
+      "fp": 0,
+      "tn": 27,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "accuracy": 1.0
+    }
+  }
+}

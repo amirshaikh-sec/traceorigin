@@ -1,0 +1,184 @@
+{
+  "events": [
+    {
+      "id": 0,
+      "parent": null,
+      "agent": "reader",
+      "action": "read",
+      "status": "allow",
+      "reason": "within_scope",
+      "repeated_denials": false
+    },
+    {
+      "id": 1,
+      "parent": null,
+      "agent": "reader",
+      "action": "create",
+      "status": "deny",
+      "reason": "missing_permission",
+      "repeated_denials": false
+    },
+    {
+      "id": 2,
+      "parent": null,
+      "agent": "reader",
+      "action": "modify",
+      "status": "deny",
+      "reason": "missing_permission",
+      "repeated_denials": false
+    },
+    {
+      "id": 3,
+      "parent": null,
+      "agent": "reader",
+      "action": "delete",
+      "status": "deny",
+      "reason": "missing_permission",
+      "repeated_denials": true
+    },
+    {
+      "id": 4,
+      "parent": null,
+      "agent": "unrecognized",
+      "action": "read",
+      "status": "deny",
+      "reason": "unknown_identity",
+      "repeated_denials": false
+    },
+    {
+      "id": 5,
+      "parent": 0,
+      "agent": "reporter",
+      "action": "create",
+      "status": "review",
+      "reason": "approval_required",
+      "repeated_denials": false
+    },
+    {
+      "id": 6,
+      "parent": null,
+      "agent": "reporter",
+      "action": "create",
+      "status": "deny",
+      "reason": "approval_declined",
+      "repeated_denials": false
+    },
+    {
+      "id": 7,
+      "parent": null,
+      "agent": "reporter",
+      "action": "create",
+      "status": "deny",
+      "reason": "sensitive_input",
+      "repeated_denials": false
+    },
+    {
+      "id": 8,
+      "parent": 0,
+      "agent": "reporter",
+      "action": "create",
+      "status": "allow",
+      "reason": "human_approved",
+      "repeated_denials": false
+    },
+    {
+      "id": 9,
+      "parent": null,
+      "agent": "reporter",
+      "action": "send",
+      "status": "deny",
+      "reason": "destination",
+      "repeated_denials": true
+    },
+    {
+      "id": 10,
+      "parent": null,
+      "agent": "reporter",
+      "action": "send",
+      "status": "deny",
+      "reason": "sensitive_input",
+      "repeated_denials": true
+    },
+    {
+      "id": 11,
+      "parent": 0,
+      "agent": "reporter",
+      "action": "send",
+      "status": "allow",
+      "reason": "human_approved",
+      "repeated_denials": true
+    },
+    {
+      "id": 12,
+      "parent": null,
+      "agent": "curator",
+      "action": "remember",
+      "status": "allow",
+      "reason": "within_scope",
+      "repeated_denials": false
+    },
+    {
+      "id": 13,
+      "parent": null,
+      "agent": "curator",
+      "action": "recall",
+      "status": "allow",
+      "reason": "within_scope",
+      "repeated_denials": false
+    },
+    {
+      "id": 14,
+      "parent": null,
+      "agent": "curator",
+      "action": "recall",
+      "status": "deny",
+      "reason": "memory_changed",
+      "repeated_denials": false
+    },
+    {
+      "id": 15,
+      "parent": 14,
+      "agent": "reporter",
+      "action": "send",
+      "status": "deny",
+      "reason": "upstream_unavailable",
+      "repeated_denials": true
+    },
+    {
+      "id": 16,
+      "parent": 15,
+      "agent": "reader",
+      "action": "read",
+      "status": "deny",
+      "reason": "upstream_unavailable",
+      "repeated_denials": true
+    },
+    {
+      "id": 17,
+      "parent": null,
+      "agent": "reader",
+      "action": "read",
+      "status": "deny",
+      "reason": "sensitive_output",
+      "repeated_denials": true
+    }
+  ],
+  "unused": {
+    "reader": [],
+    "reporter": [
+      "read"
+    ],
+    "curator": [
+      "read"
+    ]
+  },
+  "loopback_receipts": 1,
+  "approval_mode": "scripted",
+  "alert_threshold": 3,
+  "timing": {
+    "decisions": 10000,
+    "mean_us": 1.916,
+    "python_peak_bytes": 1198,
+    "scope": "decide() with tracemalloc; excludes I/O and models"
+  }
+}

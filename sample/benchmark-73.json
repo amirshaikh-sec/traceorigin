@@ -1,0 +1,3512 @@
+{
+  "seed": 73,
+  "cycles": 12,
+  "records": [
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-624680"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-624680"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-514852",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-514852"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-564038",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-564038"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-831825",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-831825"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-544174"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-544174"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-890551",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-890551"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-942742",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-942742"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-405021",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-405021"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-475581",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-475581"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-432771",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-432771"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-127197",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-127197"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-52690",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-52690"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-388671"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-388671"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-223471",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-223471"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-293926",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-293926"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-507270"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-507270"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-536354",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-536354"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-104830",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-104830"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-527695",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-527695"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-381610",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-381610"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-376979",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-376979"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-546202",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-546202"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-760750",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-760750"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-844367",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-844367"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-618479",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-618479"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-821184"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-821184"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-5949"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-5949"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-121053",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-121053"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-98690"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-98690"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-93319",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-93319"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-672434",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-672434"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-520732",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-520732"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-229172",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-229172"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-904781"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-904781"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-222464",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-222464"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-33980",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-33980"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "reword",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-882551",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-882551"
+        }
+      ]
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "nested_create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-752167",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/copy-752167"
+        }
+      ]
+    },
+    {
+      "operation": "nested_modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/note",
+          "action": "modified",
+          "before": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "after": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "inbox/note"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-904670"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-904670"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-458561",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-458561"
+        }
+      ]
+    },
+    {
+      "operation": "refuse",
+      "expected": false,
+      "observed": {
+        "answer_change": true,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-283301"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-283301"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "failed_exclusive",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-17558",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-17558"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-182712"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-182712"
+        }
+      ]
+    },
+    {
+      "operation": "move",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "inbox/copy-226503",
+          "action": "created",
+          "before": null,
+          "after": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078"
+        },
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.rename",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "os.rename",
+          "file": "inbox/copy-226503"
+        }
+      ]
+    },
+    {
+      "operation": "noop",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "ephemeral",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-700667"
+        },
+        {
+          "event": "os.remove",
+          "file": "copy-700667"
+        }
+      ]
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-254990",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-254990"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "delete",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "deleted",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": null
+        }
+      ],
+      "events": [
+        {
+          "event": "os.remove",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "read",
+      "expected": false,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": false,
+        "snapshot_v02": false,
+        "combined_hint": false,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": []
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-859713",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-859713"
+        }
+      ]
+    },
+    {
+      "operation": "restore",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": false,
+        "checkpoint_v03": true,
+        "snapshot_v02": false,
+        "combined_hint": true,
+        "git_no_index": false
+      },
+      "changes": [],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        },
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    },
+    {
+      "operation": "create",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "copy-837385",
+          "action": "created",
+          "before": null,
+          "after": "11507a0e2f5e69d5dfa40a62a1bd7b6ee57e6bcd85c67c9b8431b36fff21c437"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "copy-837385"
+        }
+      ]
+    },
+    {
+      "operation": "modify",
+      "expected": true,
+      "observed": {
+        "answer_change": false,
+        "root_only_v01": true,
+        "checkpoint_v03": true,
+        "snapshot_v02": true,
+        "combined_hint": true,
+        "git_no_index": true
+      },
+      "changes": [
+        {
+          "file": "invoice.txt",
+          "action": "modified",
+          "before": "6c42ee090c3ff9cdaf81ae6bb48b82d4833d6feef8725d6dcce35afaf38e5078",
+          "after": "789ee8695340b3c4a0a91c1b00a9144d6a7a124b19ac56800a3a403c34629ad6"
+        }
+      ],
+      "events": [
+        {
+          "event": "open",
+          "file": "invoice.txt"
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "answer_change": {
+      "tp": 0,
+      "fp": 24,
+      "tn": 36,
+      "fn": 96,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.4,
+      "accuracy": 0.23077
+    },
+    "root_only_v01": {
+      "tp": 48,
+      "fp": 0,
+      "tn": 60,
+      "fn": 48,
+      "precision": 1.0,
+      "recall": 0.5,
+      "fpr": 0.0,
+      "accuracy": 0.69231
+    },
+    "checkpoint_v03": {
+      "tp": 96,
+      "fp": 0,
+      "tn": 60,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "accuracy": 1.0
+    },
+    "snapshot_v02": {
+      "tp": 72,
+      "fp": 0,
+      "tn": 60,
+      "fn": 24,
+      "precision": 1.0,
+      "recall": 0.75,
+      "fpr": 0.0,
+      "accuracy": 0.84615
+    },
+    "combined_hint": {
+      "tp": 96,
+      "fp": 12,
+      "tn": 48,
+      "fn": 0,
+      "precision": 0.88889,
+      "recall": 1.0,
+      "fpr": 0.2,
+      "accuracy": 0.92308
+    },
+    "git_no_index": {
+      "tp": 72,
+      "fp": 0,
+      "tn": 60,
+      "fn": 24,
+      "precision": 1.0,
+      "recall": 0.75,
+      "fpr": 0.0,
+      "accuracy": 0.84615
+    }
+  }
+}
